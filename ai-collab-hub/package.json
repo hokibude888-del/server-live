@@ -1,0 +1,13 @@
+{
+  "name": "ai-collab-hub",
+  "version": "1.0.0",
+  "description": "AI Collaboration Hub — Platform kolaborasi web untuk semua AI agents",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
